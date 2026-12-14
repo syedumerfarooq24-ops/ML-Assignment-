@@ -1,6 +1,6 @@
 # Ensemble Learning for Telecom Customer Churn Prediction
 
-**Student:** Sayed Umer Ahmed  \\  
+**Student:** Syed Umer Ahmed  \\  
 **Roll number:** 24F-AI-014  \\  
 **Course:** Machine Learning – Complex Computing Problem (CLO 2)
 
